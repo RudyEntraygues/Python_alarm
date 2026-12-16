@@ -1,5 +1,6 @@
 import datetime
 import time
+import winsound
 
 invalid = True
 finish = False
@@ -49,6 +50,9 @@ while (finish == False):
 
     time.sleep(secondsuntilalarm)
     print ("ALARM! ALARM! ALARM!")
+    for i in range(5):
+        winsound.Beep(1000, 500) # Fréquence de 1000 Hz pendant 1 seconde
+        time.sleep(0.2)
     print("Voulez vous mettre une autre alarme ? (oui/non): ")
     user_inputyorn = input(">> ").strip().lower()
     if user_inputyorn == "oui":
