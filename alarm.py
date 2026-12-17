@@ -1,3 +1,4 @@
+from tkinter import *
 import datetime
 import time
 import winsound
@@ -6,6 +7,17 @@ invalid = True
 finish = False
 
 while (finish == False):
+
+    windows=Tk()
+    windows.title("Alarm Clock")
+    htLabel = Label(windows, text="Entrez l'heure de l'alarme (format HH:MM) : ")
+    htLabel.pack()
+    ht = StringVar()
+    ht.set("00:00")
+    saisieHT = Entry(windows, textvariable=ht)
+    saisieHT.pack()
+    bouton1 = Button(windows, text="Valider", command=windows.quit)
+    bouton1.pack()
 
     while (invalid):
         # Avoir une heure valide 
